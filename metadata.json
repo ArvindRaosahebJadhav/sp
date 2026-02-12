@@ -1,0 +1,8 @@
+{
+  "name": "Super Power Systems - Mahindra Generator Dealer",
+  "description": "High-conversion industrial website for an authorized Mahindra Powerol Diesel Generator dealer, featuring sales, rentals, AMC, and installation services.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
